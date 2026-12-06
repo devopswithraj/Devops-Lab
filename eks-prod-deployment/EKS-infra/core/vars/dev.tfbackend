@@ -1,0 +1,5 @@
+bucket       = "tfrm-state-bucket"
+key          = "nov26k8s/dev/cluster/terraform.tfstate"
+region       = "us-east-1"
+encrypt      = true
+use_lockfile = true
